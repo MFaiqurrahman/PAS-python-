@@ -64,12 +64,12 @@ Jika dikaitkan dengan poin SDG's, aplikasi ini masuk ke poin:
 
 
 
-<h2 style="color:lightgreen;">TABEL UJI</h2>
+<h2 style="color:lightgreen;">5. TABEL UJI</h2>
 <img style="heigth:40px; width:600px;" src="TABEL UJI.png">
 <br>
 <br>
 <br>
 <!-- PEMISAH -->
-<h2 style="color:lightgreen;">LINK VIDIO PERSENTASI</h2>
+<h2 style="color:lightgreen;">6. LINK VIDIO PERSENTASI</h2>
 <div style="color:yellow; font-size:20px;"
 >https://drive.google.com/file/d/10wxMJPVRP2n3B8_c7sPupl1ZtHsySHlH/view?usp=sharing</div>
