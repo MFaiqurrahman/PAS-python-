@@ -25,26 +25,32 @@ Jika dikaitkan dengan poin SDG's, aplikasi ini masuk ke poin:
 </p>
 </div>
 <br>
+
+
+
+
 <!-- PEMISAH -->
+
+
+
 <h2 style="color:lightgreen;">3. FITUR </h2>
-<div style="color:yellow;>
+<div style="color:yellow;">
 <p>
 
 - Aplikasi akan menampilkan monitor yg berisikan: kondisi saat ini, saran dan    peringatan, durasi akumulasi screen-time dalam 30 hari, rata-rata per hari.
-
 - Input data harian (C), Mencatat data DD-MM-YY dan total durasi harian screen-time harian.
-
 - Cek riwayat (R), Menampilkan seluruh catatan yang pernah di input.
-
 - Update jam jika ada kesalahan input (U), Input ulang jam yang diinput jika salah.
-
 - Hapus baris hari tertentu (D), Menghapus data di hari tertentu atau 1 hari.
-
 - Insyaallah tahan error.
 </p>
 </div>
 <br>
+
+
+
 <!-- PEMISAH -->
+
 <h2 style="color:lightgreen;">4. Cara penggunaan</h2>
 <div style="color:yellow;">
 1. Pastikan python versi terbaru sudah diinstall di device.<br><br>
@@ -52,7 +58,12 @@ Jika dikaitkan dengan poin SDG's, aplikasi ini masuk ke poin:
 3. Jalankan di terminal atau aplikasi code lainnya. 
 </div>
 <br>
+
+
 <!-- PEMISAH -->
+
+
+
 <h2 style="color:lightgreen;">TABEL UJI</h2>
 <img style="heigth:40px; width:600px;" src="TABEL UJI.png">
 <br>
